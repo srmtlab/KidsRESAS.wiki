@@ -1,3 +1,5 @@
+How to set up the development environment
+
 To develop this app locally, please follow the instructions below.
 
 ### Build the app
